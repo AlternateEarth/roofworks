@@ -174,7 +174,7 @@ public final class ModBlocks {
     }
 
     // Flat, mutually-exclusive loader/version blocks rather than nesting a version marker inside
-    // an already-disabled comment block - see AGENTS.md's Stonecutter nesting gotcha.
+    // an already-disabled comment block
     /*? if forge {*/
     /*public static void onRegister(RegisterEvent event) {
         event.register(ForgeRegistries.Keys.BLOCKS, helper -> forEachBlock((name, block) -> helper.register(id(name), block)));

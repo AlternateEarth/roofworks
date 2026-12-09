@@ -4,9 +4,6 @@ package net.alternateearth.roofworks.client;
 // slope geometry (SlopeBakedModel before 1.21.11, SlopeBlockStateModel from 1.21.11).
 // Fabric: the "client" entrypoint in fabric.mod.json. Forge/NeoForge: Roofworks registers
 // onModifyBakingResult on the mod event bus, on the client only.
-//
-// One flat block per loader and version range (see AGENTS.md: markers must not nest inside a block
-// that is disabled in the source).
 
 import net.alternateearth.roofworks.Roofworks;
 import net.alternateearth.roofworks.registry.ModBlocks;
