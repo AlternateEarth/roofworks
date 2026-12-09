@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "roofworks:block/cedar_shingles",
+    "top": "roofworks:block/cedar_shingles",
+    "side": "roofworks:block/cedar_shingles"
+  }
+}

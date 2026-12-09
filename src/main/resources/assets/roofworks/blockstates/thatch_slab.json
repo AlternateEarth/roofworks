@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "roofworks:block/thatch_slab"
+    },
+    "type=double": {
+      "model": "roofworks:block/thatch"
+    },
+    "type=top": {
+      "model": "roofworks:block/thatch_slab_top"
+    }
+  }
+}

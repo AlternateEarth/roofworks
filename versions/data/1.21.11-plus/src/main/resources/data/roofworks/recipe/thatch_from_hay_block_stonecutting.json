@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:hay_block",
+  "result": {
+    "id": "roofworks:thatch",
+    "count": 1
+  }
+}

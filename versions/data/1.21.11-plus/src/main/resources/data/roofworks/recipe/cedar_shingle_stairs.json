@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:cedar_shingles"
+  },
+  "result": {
+    "id": "roofworks:cedar_shingle_stairs",
+    "count": 4
+  }
+}

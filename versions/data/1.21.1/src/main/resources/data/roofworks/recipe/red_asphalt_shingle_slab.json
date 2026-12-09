@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:red_asphalt_shingles"
+    }
+  },
+  "result": {
+    "id": "roofworks:red_asphalt_shingle_slab",
+    "count": 6
+  }
+}

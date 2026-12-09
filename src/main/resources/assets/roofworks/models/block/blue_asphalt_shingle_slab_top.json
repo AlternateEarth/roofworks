@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "roofworks:block/blue_asphalt_shingles",
+    "top": "roofworks:block/blue_asphalt_shingles",
+    "side": "roofworks:block/blue_asphalt_shingles"
+  }
+}

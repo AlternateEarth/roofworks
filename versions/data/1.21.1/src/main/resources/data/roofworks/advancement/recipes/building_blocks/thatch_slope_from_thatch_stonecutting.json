@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:thatch_slope_from_thatch_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_thatch": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roofworks:thatch"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_thatch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:thatch_slope_from_thatch_stonecutting"
+    ]
+  }
+}

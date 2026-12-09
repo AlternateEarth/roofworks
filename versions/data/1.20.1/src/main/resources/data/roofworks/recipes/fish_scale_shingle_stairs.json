@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:fish_scale_shingles"
+    }
+  },
+  "result": {
+    "item": "roofworks:fish_scale_shingle_stairs",
+    "count": 4
+  }
+}

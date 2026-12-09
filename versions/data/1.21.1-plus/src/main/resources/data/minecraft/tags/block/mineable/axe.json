@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "roofworks:cedar_shingles",
+    "roofworks:cedar_shingle_stairs",
+    "roofworks:cedar_shingle_slab",
+    "roofworks:cedar_shingle_slope"
+  ]
+}

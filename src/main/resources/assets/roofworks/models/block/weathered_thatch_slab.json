@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "roofworks:block/weathered_thatch",
+    "top": "roofworks:block/weathered_thatch",
+    "side": "roofworks:block/weathered_thatch"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "## ",
+    " ##"
+  ],
+  "key": {
+    "#": "minecraft:polished_deepslate"
+  },
+  "result": {
+    "id": "roofworks:fish_scale_shingles",
+    "count": 4
+  }
+}

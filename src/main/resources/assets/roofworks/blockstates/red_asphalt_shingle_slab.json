@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "roofworks:block/red_asphalt_shingle_slab"
+    },
+    "type=double": {
+      "model": "roofworks:block/red_asphalt_shingles"
+    },
+    "type=top": {
+      "model": "roofworks:block/red_asphalt_shingle_slab_top"
+    }
+  }
+}

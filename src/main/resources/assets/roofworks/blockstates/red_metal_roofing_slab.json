@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "roofworks:block/red_metal_roofing_slab"
+    },
+    "type=double": {
+      "model": "roofworks:block/red_metal_roofing"
+    },
+    "type=top": {
+      "model": "roofworks:block/red_metal_roofing_slab_top"
+    }
+  }
+}

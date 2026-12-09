@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:slate_roof_tiles"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_cobbled_deepslate": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cobbled_deepslate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cobbled_deepslate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:slate_roof_tiles"
+    ]
+  }
+}

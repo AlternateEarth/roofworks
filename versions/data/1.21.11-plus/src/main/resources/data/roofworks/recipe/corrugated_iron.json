@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "## ",
+    " ##"
+  ],
+  "key": {
+    "#": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "roofworks:corrugated_iron",
+    "count": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:terracotta_roof_tiles"
+    }
+  },
+  "result": {
+    "id": "roofworks:terracotta_roof_tile_stairs",
+    "count": 4
+  }
+}

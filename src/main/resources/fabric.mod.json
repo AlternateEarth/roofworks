@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "roofworks",
+	"version": "${version}",
+	"name": "Roofworks",
+	"description": "Roof tiles, shingles, thatch and metal roofing as blocks, slabs, stairs and slopes",
+	"authors": ["kylelaverty"],
+	"contact": {
+		"repo": "https://github.com/AlternateEarth/roofworks",
+		"sources": "https://github.com/AlternateEarth/roofworks",
+		"issues": "https://github.com/AlternateEarth/roofworks/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/roofworks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.alternateearth.roofworks.Roofworks"
+		],
+		"client": [
+			"net.alternateearth.roofworks.client.RoofworksClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"fabric-api": "*",
+		"minecraft": "~${minecraftVersion}",
+		"java": ">=17"
+	}
+}

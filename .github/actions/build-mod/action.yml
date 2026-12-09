@@ -1,0 +1,54 @@
+name: 'Build Mod'
+description: 'Sets up JDKs and Gradle, checks generated assets, then builds every target. Assumes the repo is already checked out.'
+inputs:
+  java-version:
+    description: 'JDK version to run Gradle with'
+    required: false
+    default: '21'
+runs:
+  using: 'composite'
+  steps:
+    - name: Validate Gradle wrapper
+      uses: gradle/actions/wrapper-validation@3f131e8634966bd73d06cc69884922b02e6faf92 # v6.2.0
+
+    - name: Set Up Python
+      uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+      with:
+        python-version: '3.12'
+
+    - name: Verify generated assets are up to date
+      # tools/generate_assets.py owns every texture, model, blockstate, lang entry, recipe,
+      # advancement, loot table and tag. --check regenerates in memory and fails on any
+      # difference from what's committed (PNGs compared by pixels, not bytes).
+      shell: bash
+      run: |
+        pip install pillow
+        python3 tools/generate_assets.py --check
+
+    - name: Set Up JDK 17 and 25 (1.20.1 and 26.2 toolchains)
+      # The 1.20.1 targets compile with a Java 17 toolchain and 26.2 with Java 25, which Gradle
+      # won't download itself.
+      uses: actions/setup-java@0f481fcb613427c0f801b606911222b5b6f3083a # v5.5.0
+      with:
+        distribution: "temurin"
+        java-version: |
+          17
+          25
+
+    - name: Set Up JDK ${{ inputs.java-version }}
+      # Installed last so it is the JAVA_HOME Gradle itself runs on.
+      uses: actions/setup-java@0f481fcb613427c0f801b606911222b5b6f3083a # v5.5.0
+      with:
+        distribution: "temurin"
+        java-version: ${{ inputs.java-version }}
+
+    - name: Make Gradle Wrapper Executable
+      shell: bash
+      run: chmod +x ./gradlew
+
+    - name: Setup Gradle For Optimal Use
+      uses: gradle/actions/setup-gradle@3f131e8634966bd73d06cc69884922b02e6faf92 # v6.2.0
+
+    - name: Build With Gradle
+      shell: bash
+      run: ./gradlew build

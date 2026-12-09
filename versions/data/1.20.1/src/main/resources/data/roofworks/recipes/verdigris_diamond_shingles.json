@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "## ",
+    " ##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:oxidized_copper"
+    }
+  },
+  "result": {
+    "item": "roofworks:verdigris_diamond_shingles",
+    "count": 4
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "roofworks:block/glass_roof_tiles"
+  },
+  "render_type": "minecraft:translucent"
+}

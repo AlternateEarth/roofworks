@@ -1,0 +1,36 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+bin/
+src/main/generated/yarn/.cache
+src/main/generated/mojmap/.cache
+
+# eclipse
+*.launch
+
+# idea
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+.vscode/
+.factorypath
+
+# macos
+*.DS_Store
+
+# fabric
+run/
+
+# vim
+*.swp
+
+# local agent working docs (plans, notes) - not meant to be tracked
+.agents/
+
+# Python bytecode
+__pycache__/

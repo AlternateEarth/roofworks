@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:asphalt_shingles",
+    "D": "minecraft:blue_dye"
+  },
+  "result": {
+    "id": "roofworks:blue_asphalt_shingles",
+    "count": 8
+  }
+}

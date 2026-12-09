@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "roofworks:blue_asphalt_shingles"
+  },
+  "result": {
+    "id": "roofworks:blue_asphalt_shingle_stairs",
+    "count": 1
+  }
+}

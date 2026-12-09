@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "roofworks:rusty_corrugated_iron"
+  },
+  "result": "roofworks:rusty_corrugated_iron_slab",
+  "count": 2
+}

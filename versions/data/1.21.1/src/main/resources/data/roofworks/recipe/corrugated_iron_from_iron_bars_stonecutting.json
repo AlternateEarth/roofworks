@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "roofworks:corrugated_iron",
+    "count": 1
+  }
+}

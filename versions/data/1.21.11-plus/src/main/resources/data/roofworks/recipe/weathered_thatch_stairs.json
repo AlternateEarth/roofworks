@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:weathered_thatch"
+  },
+  "result": {
+    "id": "roofworks:weathered_thatch_stairs",
+    "count": 4
+  }
+}

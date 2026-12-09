@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:cedar_shingles"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_spruce_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:spruce_planks"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_spruce_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:cedar_shingles"
+    ]
+  }
+}

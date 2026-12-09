@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:terracotta_roof_tile_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_terracotta_roof_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roofworks:terracotta_roof_tiles"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_terracotta_roof_tiles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:terracotta_roof_tile_slab"
+    ]
+  },
+  "sends_telemetry_event": false
+}

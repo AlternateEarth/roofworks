@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "roofworks:blue_metal_roofing",
+  "result": {
+    "id": "roofworks:blue_metal_roofing_slab",
+    "count": 2
+  }
+}

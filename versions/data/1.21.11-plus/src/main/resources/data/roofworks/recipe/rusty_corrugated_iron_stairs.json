@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:rusty_corrugated_iron"
+  },
+  "result": {
+    "id": "roofworks:rusty_corrugated_iron_stairs",
+    "count": 4
+  }
+}

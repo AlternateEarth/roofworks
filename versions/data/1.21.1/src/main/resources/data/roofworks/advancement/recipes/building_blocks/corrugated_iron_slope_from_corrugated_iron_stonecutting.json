@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:corrugated_iron_slope_from_corrugated_iron_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_corrugated_iron": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roofworks:corrugated_iron"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_corrugated_iron"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:corrugated_iron_slope_from_corrugated_iron_stonecutting"
+    ]
+  }
+}

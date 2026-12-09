@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "roofworks:terracotta_roof_tile_slab",
+    "roofworks:red_clay_roof_tile_slab",
+    "roofworks:slate_roof_tile_slab",
+    "roofworks:fish_scale_shingle_slab",
+    "roofworks:cedar_shingle_slab",
+    "roofworks:asphalt_shingle_slab",
+    "roofworks:red_asphalt_shingle_slab",
+    "roofworks:green_asphalt_shingle_slab",
+    "roofworks:blue_asphalt_shingle_slab",
+    "roofworks:verdigris_diamond_shingle_slab",
+    "roofworks:thatch_slab",
+    "roofworks:weathered_thatch_slab",
+    "roofworks:metal_roofing_slab",
+    "roofworks:red_metal_roofing_slab",
+    "roofworks:green_metal_roofing_slab",
+    "roofworks:charcoal_metal_roofing_slab",
+    "roofworks:blue_metal_roofing_slab",
+    "roofworks:corrugated_iron_slab",
+    "roofworks:rusty_corrugated_iron_slab",
+    "roofworks:glass_roof_tile_slab"
+  ]
+}

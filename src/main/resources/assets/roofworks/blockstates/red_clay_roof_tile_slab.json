@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "roofworks:block/red_clay_roof_tile_slab"
+    },
+    "type=double": {
+      "model": "roofworks:block/red_clay_roof_tiles"
+    },
+    "type=top": {
+      "model": "roofworks:block/red_clay_roof_tile_slab_top"
+    }
+  }
+}

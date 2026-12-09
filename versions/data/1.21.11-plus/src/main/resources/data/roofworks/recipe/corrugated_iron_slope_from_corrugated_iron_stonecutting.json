@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "roofworks:corrugated_iron",
+  "result": {
+    "id": "roofworks:corrugated_iron_slope",
+    "count": 2
+  }
+}

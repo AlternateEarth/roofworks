@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "roofworks:block/charcoal_metal_roofing"
+  }
+}

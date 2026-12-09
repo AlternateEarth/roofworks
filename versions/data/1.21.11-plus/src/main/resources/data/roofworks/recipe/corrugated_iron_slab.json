@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:corrugated_iron"
+  },
+  "result": {
+    "id": "roofworks:corrugated_iron_slab",
+    "count": 6
+  }
+}

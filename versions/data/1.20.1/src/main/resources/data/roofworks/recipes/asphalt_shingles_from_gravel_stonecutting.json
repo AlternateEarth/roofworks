@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:gravel"
+  },
+  "result": "roofworks:asphalt_shingles",
+  "count": 1
+}

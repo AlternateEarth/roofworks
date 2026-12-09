@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "# ",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:cedar_shingles"
+    }
+  },
+  "result": {
+    "item": "roofworks:cedar_shingle_slope",
+    "count": 6
+  }
+}

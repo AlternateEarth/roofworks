@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:blue_asphalt_shingle_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_blue_asphalt_shingles": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roofworks:blue_asphalt_shingles"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blue_asphalt_shingles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:blue_asphalt_shingle_slab"
+    ]
+  }
+}

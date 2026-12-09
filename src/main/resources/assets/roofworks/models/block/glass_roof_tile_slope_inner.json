@@ -1,0 +1,9 @@
+{
+  "parent": "roofworks:block/template_slope_inner",
+  "textures": {
+    "bottom": "roofworks:block/glass_roof_tiles",
+    "top": "roofworks:block/glass_roof_tiles",
+    "side": "roofworks:block/glass_roof_tiles"
+  },
+  "render_type": "minecraft:translucent"
+}

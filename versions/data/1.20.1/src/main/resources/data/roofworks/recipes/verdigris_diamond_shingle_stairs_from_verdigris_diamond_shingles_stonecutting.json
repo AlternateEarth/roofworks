@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "roofworks:verdigris_diamond_shingles"
+  },
+  "result": "roofworks:verdigris_diamond_shingle_stairs",
+  "count": 1
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "roofworks:terracotta_roof_tile_stairs",
+    "roofworks:red_clay_roof_tile_stairs",
+    "roofworks:slate_roof_tile_stairs",
+    "roofworks:fish_scale_shingle_stairs",
+    "roofworks:cedar_shingle_stairs",
+    "roofworks:asphalt_shingle_stairs",
+    "roofworks:red_asphalt_shingle_stairs",
+    "roofworks:green_asphalt_shingle_stairs",
+    "roofworks:blue_asphalt_shingle_stairs",
+    "roofworks:verdigris_diamond_shingle_stairs",
+    "roofworks:thatch_stairs",
+    "roofworks:weathered_thatch_stairs",
+    "roofworks:metal_roofing_stairs",
+    "roofworks:red_metal_roofing_stairs",
+    "roofworks:green_metal_roofing_stairs",
+    "roofworks:charcoal_metal_roofing_stairs",
+    "roofworks:blue_metal_roofing_stairs",
+    "roofworks:corrugated_iron_stairs",
+    "roofworks:rusty_corrugated_iron_stairs",
+    "roofworks:glass_roof_tile_stairs"
+  ]
+}

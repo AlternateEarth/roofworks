@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "roofworks:block/blue_metal_roofing",
+    "top": "roofworks:block/blue_metal_roofing",
+    "side": "roofworks:block/blue_metal_roofing"
+  }
+}

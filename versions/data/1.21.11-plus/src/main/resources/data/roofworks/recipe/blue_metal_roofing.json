@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:metal_roofing",
+    "D": "minecraft:blue_dye"
+  },
+  "result": {
+    "id": "roofworks:blue_metal_roofing",
+    "count": 8
+  }
+}

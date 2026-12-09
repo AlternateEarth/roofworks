@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "roofworks:cedar_shingles"
+  },
+  "result": "roofworks:cedar_shingle_stairs",
+  "count": 1
+}

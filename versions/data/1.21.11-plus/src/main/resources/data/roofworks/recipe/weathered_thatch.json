@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:thatch",
+    "D": "minecraft:moss_block"
+  },
+  "result": {
+    "id": "roofworks:weathered_thatch",
+    "count": 8
+  }
+}

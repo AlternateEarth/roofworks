@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:verdigris_diamond_shingles"
+    }
+  },
+  "result": {
+    "item": "roofworks:verdigris_diamond_shingle_slab",
+    "count": 6
+  }
+}

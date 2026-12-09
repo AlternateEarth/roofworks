@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "roofworks:metal_roofing"
+  },
+  "result": {
+    "id": "roofworks:metal_roofing_slope",
+    "count": 2
+  }
+}

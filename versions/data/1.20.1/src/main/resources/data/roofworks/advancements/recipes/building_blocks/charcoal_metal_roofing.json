@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "roofworks:charcoal_metal_roofing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_metal_roofing": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roofworks:metal_roofing"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_metal_roofing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roofworks:charcoal_metal_roofing"
+    ]
+  },
+  "sends_telemetry_event": false
+}

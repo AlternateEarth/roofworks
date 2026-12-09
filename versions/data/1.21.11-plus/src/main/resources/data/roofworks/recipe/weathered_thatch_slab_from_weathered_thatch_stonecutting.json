@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "roofworks:weathered_thatch",
+  "result": {
+    "id": "roofworks:weathered_thatch_slab",
+    "count": 2
+  }
+}

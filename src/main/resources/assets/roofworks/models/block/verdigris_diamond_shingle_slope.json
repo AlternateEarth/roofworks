@@ -1,0 +1,8 @@
+{
+  "parent": "roofworks:block/template_slope",
+  "textures": {
+    "bottom": "roofworks:block/verdigris_diamond_shingles",
+    "top": "roofworks:block/verdigris_diamond_shingles",
+    "side": "roofworks:block/verdigris_diamond_shingles"
+  }
+}

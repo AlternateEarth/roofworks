@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:slate_roof_tiles"
+    }
+  },
+  "result": {
+    "id": "roofworks:slate_roof_tile_slab",
+    "count": 6
+  }
+}

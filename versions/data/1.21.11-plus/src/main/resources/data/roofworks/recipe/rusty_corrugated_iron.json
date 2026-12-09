@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:corrugated_iron",
+    "D": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "roofworks:rusty_corrugated_iron",
+    "count": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "# ",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:green_metal_roofing"
+    }
+  },
+  "result": {
+    "id": "roofworks:green_metal_roofing_slope",
+    "count": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "# ",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "roofworks:red_asphalt_shingles"
+    }
+  },
+  "result": {
+    "item": "roofworks:red_asphalt_shingle_slope",
+    "count": 6
+  }
+}

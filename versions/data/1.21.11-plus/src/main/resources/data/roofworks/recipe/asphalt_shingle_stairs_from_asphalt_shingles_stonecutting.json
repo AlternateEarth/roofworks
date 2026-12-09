@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "roofworks:asphalt_shingles",
+  "result": {
+    "id": "roofworks:asphalt_shingle_stairs",
+    "count": 1
+  }
+}

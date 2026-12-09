@@ -1,0 +1,8 @@
+{
+  "parent": "roofworks:block/template_slope_inner",
+  "textures": {
+    "bottom": "roofworks:block/rusty_corrugated_iron",
+    "top": "roofworks:block/rusty_corrugated_iron",
+    "side": "roofworks:block/rusty_corrugated_iron"
+  }
+}

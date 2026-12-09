@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:green_metal_roofing"
+  },
+  "result": {
+    "id": "roofworks:green_metal_roofing_slab",
+    "count": 6
+  }
+}

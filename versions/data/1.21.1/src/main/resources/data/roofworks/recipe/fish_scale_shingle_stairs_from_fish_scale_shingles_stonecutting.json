@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "roofworks:fish_scale_shingles"
+  },
+  "result": {
+    "id": "roofworks:fish_scale_shingle_stairs",
+    "count": 1
+  }
+}

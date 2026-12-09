@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "roofworks:thatch",
+  "result": {
+    "id": "roofworks:thatch_stairs",
+    "count": 1
+  }
+}

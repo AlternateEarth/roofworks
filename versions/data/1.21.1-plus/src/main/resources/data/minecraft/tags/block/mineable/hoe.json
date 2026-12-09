@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "roofworks:thatch",
+    "roofworks:thatch_stairs",
+    "roofworks:thatch_slab",
+    "roofworks:thatch_slope",
+    "roofworks:weathered_thatch",
+    "roofworks:weathered_thatch_stairs",
+    "roofworks:weathered_thatch_slab",
+    "roofworks:weathered_thatch_slope"
+  ]
+}

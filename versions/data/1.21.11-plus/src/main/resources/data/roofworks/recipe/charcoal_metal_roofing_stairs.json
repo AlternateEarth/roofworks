@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "roofworks:charcoal_metal_roofing"
+  },
+  "result": {
+    "id": "roofworks:charcoal_metal_roofing_stairs",
+    "count": 4
+  }
+}
